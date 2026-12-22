@@ -79,7 +79,7 @@ html[data-theme="night"] .naro-halo { opacity: 1; }
 .naro-side-start { inset-inline-start: var(--edge); text-align: start; }
 .naro-side-end { inset-inline-end: var(--edge); text-align: end; }
 .naro-side ul { height: 100%; max-height: 280px; display: grid; grid-auto-rows: 1fr; }
-.naro-side a { position: relative; display: inline-flex; align-items: center; height: 100%; font-family: var(--font-baloo), sans-serif; font-weight: 700; font-size: clamp(1.1rem, min(1.5vw, 2.7svh), 1.45rem); line-height: 1.3; white-space: nowrap; }
+.naro-side a { position: relative; display: inline-flex; align-items: center; height: 100%; font-family: var(--font-arabic), var(--font-latin), sans-serif; font-weight: 700; font-size: clamp(1.1rem, min(1.5vw, 2.7svh), 1.45rem); line-height: 1.3; white-space: nowrap; }
 .naro-side a::after { content: ""; position: absolute; inset: auto 0 calc(50% - 1.05em); height: 3px; border-radius: 3px; background: var(--orange); scale: 0 1; transition: scale 0.22s ease-out; }
 .naro-side-start a:dir(rtl)::after, .naro-side-end a:dir(ltr)::after { transform-origin: right; }
 .naro-side-start a:dir(ltr)::after, .naro-side-end a:dir(rtl)::after { transform-origin: left; }
@@ -91,7 +91,7 @@ html[data-theme="night"] .naro-halo { opacity: 1; }
 .naro-go {
   display: inline-block; padding: 0.5em 1.6em 0.42em; border-radius: 999px;
   background: var(--orange); color: #fff;
-  font-family: var(--font-baloo), sans-serif; font-weight: 800; font-size: clamp(1.2rem, 2.9svh, 1.6rem); line-height: 1.45;
+  font-family: var(--font-arabic), var(--font-latin), sans-serif; font-weight: 800; font-size: clamp(1.2rem, 2.9svh, 1.6rem); line-height: 1.45;
   box-shadow: 0 5px 0 #9c3f00; transition: translate 0.15s, box-shadow 0.15s;
 }
 .naro-go:hover { translate: 0 -2px; box-shadow: 0 7px 0 #9c3f00; }
@@ -99,7 +99,7 @@ html[data-theme="night"] .naro-halo { opacity: 1; }
 .naro .naro-go:focus-visible { border-radius: 999px; }
 
 .naro-tools { position: absolute; top: clamp(16px, 4.6svh, 44px); inset-inline-end: var(--edge); display: flex; align-items: center; gap: 18px; }
-.naro-lang { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--font-baloo), sans-serif; font-weight: 700; font-size: 1.1rem; }
+.naro-lang { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--font-arabic), var(--font-latin), sans-serif; font-weight: 700; font-size: 1.1rem; }
 .naro-lang:hover { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 3px; text-underline-offset: 7px; }
 .naro-theme { direction: ltr; width: 76px; height: 44px; padding: 4px; border: 0; border-radius: 99px; background: var(--teal); cursor: pointer; transition: background-color 0.4s; }
 .naro .naro-theme:focus-visible { border-radius: 99px; }
