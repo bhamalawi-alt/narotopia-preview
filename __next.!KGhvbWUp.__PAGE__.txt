@@ -1,0 +1,22 @@
+3:"$Sreact.fragment"
+4:"/narotopia-preview/_next/static/chunks/1zcep8djw-sum.js"
+5:"/narotopia-preview/_next/static/chunks/0gaqj4sb3__4b.js"
+6:I[95387,["$4","$5"],"NaroStage"]
+7:I[54238,["$4"],"OutletBoundary"]
+8:"$Sreact.suspense"
+c:"ViewportBoundary"
+d:I[54238,["$4"],"$c"]
+e:"MetadataBoundary"
+f:I[54238,["$4"],"$e"]
+10:I[62881,["$4"],"IconMark"]
+:HL["/narotopia-preview/_next/static/chunks/2xerrjmeonwl8.css","style"]
+b:X
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"[{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"@id\":\"https://narotopia.com/#org\",\"name\":\"ناروتوبيا\",\"alternateName\":\"Narotopia\",\"url\":\"https://narotopia.com\",\"logo\":\"https://narotopia.com/logo.svg\",\"email\":\"hello@narotopia.com\",\"description\":\"ناروتوبيا تصنع قصصا عربية مصورة ومخصصة للأطفال من 3 إلى 9 سنوات، يكون الطفل بطلها باسمه وشكله، وترويها البومة نارو.\",\"areaServed\":[\"EG\",\"SA\",\"AE\",\"KW\",\"QA\",\"BH\",\"OM\"],\"sameAs\":[\"https://instagram.com/narotopia\",\"https://tiktok.com/@narotopia\",\"https://facebook.com/narotopia\",\"https://youtube.com/@narotopia\"]},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://narotopia.com/#website\",\"name\":\"ناروتوبيا\",\"url\":\"https://narotopia.com\",\"inLanguage\":\"ar\",\"publisher\":{\"@id\":\"https://narotopia.com/#org\"}}]"}}],["$","$L6",null,{}]],[["$","link","0",{"rel":"stylesheet","href":"/narotopia-preview/_next/static/chunks/2xerrjmeonwl8.css","precedence":"next"}],["$","script","script-0",{"src":"/narotopia-preview/_next/static/chunks/0gaqj4sb3__4b.js","async":true}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"p":"$@a","v":null,"s":"$b"}}]]
+1:[["children",{"s":"(home)","c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$Ld",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#e4e3eb"}]]}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"قصص أطفال مخصصة باسم طفلك | ناروتوبيا"}],["$","meta","1",{"name":"description","content":"اصنع قصة عربية مصورة يكون طفلك بطلها باسمه وشكله، ترويها البومة نارو. للأطفال من 3 إلى 9 سنوات. معاينة مجانية، ثم PDF أو كتاب مطبوع يصل إلى بيتك."}],["$","meta","2",{"name":"application-name","content":"ناروتوبيا"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://narotopia.com/"}],["$","link","5",{"rel":"alternate","hrefLang":"ar","href":"https://narotopia.com/"}],["$","link","6",{"rel":"alternate","hrefLang":"en","href":"https://narotopia.com/en/"}],["$","meta","7",{"name":"format-detection","content":"telephone=no"}],["$","meta","8",{"property":"og:title","content":"قصص أطفال مخصصة باسم طفلك | ناروتوبيا"}],["$","meta","9",{"property":"og:description","content":"اصنع قصة عربية مصورة يكون طفلك بطلها باسمه وشكله، ترويها البومة نارو. للأطفال من 3 إلى 9 سنوات. معاينة مجانية، ثم PDF أو كتاب مطبوع يصل إلى بيتك."}],["$","meta","10",{"property":"og:site_name","content":"ناروتوبيا"}],["$","meta","11",{"property":"og:locale","content":"ar_EG"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"قصص أطفال مخصصة باسم طفلك | ناروتوبيا"}],["$","meta","15",{"name":"twitter:description","content":"اصنع قصة عربية مصورة يكون طفلك بطلها باسمه وشكله، ترويها البومة نارو. للأطفال من 3 إلى 9 سنوات. معاينة مجانية، ثم PDF أو كتاب مطبوع يصل إلى بيتك."}],["$","link","16",{"rel":"icon","href":"/narotopia-preview/icon.svg?icon.2xkg64yyyavs-.svg","sizes":"any","type":"image/svg+xml"}],["$","$L10","17",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@11","v":null,"s":"$b"}},"u":"$@12","b":"9UdTgvx9mBO7bGg0vKVea"}
+9:null
+12:true
+b:300
+b:C
+11:"$undefined"
+a:"$undefined"
